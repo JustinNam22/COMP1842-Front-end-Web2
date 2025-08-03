@@ -13,6 +13,9 @@
           <router-link to="/test" class="item">
             <i class="search icon"></i> Search Student Information
           </router-link>
+          <router-link to="/info" class="item">
+            <i class="info circle icon"></i> View Info
+          </router-link>
         </div>
       </div>
     </div>
@@ -22,7 +25,7 @@
       <div class="ui one column grid">
         <div class="column">
           <router-view />
-          <!-- Flash message moved below the view -->
+          <!-- Flash message-->
           <flash-message class="myFlash"></flash-message>
         </div>
       </div>
@@ -44,21 +47,19 @@ export default {
 
 .navbar {
   background-color: #084472 !important;
-  padding: 2em 0; /* Tăng chiều cao */
+  padding: 2em 0;
 }
 
-/* Làm chữ và icon trong navbar to hơn */
 .navbar .menu .item {
-  font-size: 1.3em; /* chữ to */
-  padding: 1em 1.5em; /* khoảng cách các mục */
+  font-size: 1.3em;
+  padding: 1em 1.5em;
 }
 
 .navbar .icon {
-  font-size: 1.4em !important; /* icon to hơn */
+  font-size: 1.4em !important;
   margin-right: 0.5em;
 }
 
-/* Flash message below table */
 .myFlash {
   width: 100%;
   max-width: 400px;
@@ -66,7 +67,6 @@ export default {
   position: relative;
 }
 
-/* Form controls */
 input {
   width: 300px;
 }

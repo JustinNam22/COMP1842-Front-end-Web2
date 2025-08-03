@@ -1,4 +1,4 @@
-<!-- Attendance System Page -->
+<!-- List of Students Page -->
 <template>
   <div class="container">
     <div style="display: flex; align-items: center; justify-content: center; gap: 2em; margin-bottom: 1em;">

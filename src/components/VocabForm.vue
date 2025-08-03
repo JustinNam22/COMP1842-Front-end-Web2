@@ -1,6 +1,5 @@
 <template>
   <form action="#" @submit.prevent="onSubmit">
-    <!-- THÔNG BÁO LỖI -->
     <p v-if="errorNameRequired" class="error">Please enter name.</p>
     <p v-else-if="errorNameFormat" class="error">Name must not contain numbers or special characters.</p>
 

@@ -46,7 +46,7 @@ export const api = {
 
   checkIDExists: handleError(async id => {
     const res = await axios.get(`${baseURL}?ID=${id}`);
-    return res.data.length > 0; // true nếu ID đã tồn tại
+    return res.data.length > 0; 
   }),
   
 };

@@ -1,7 +1,7 @@
 <!-- Student Information Page -->
 <template>
   <div class="container">
-    <!-- Hình kế bên chữ Student Information -->
+    
     <div style="display: flex; align-items: center; justify-content: center; gap: 1.5em; margin-bottom: 1em;">
       <img 
         src="/G.jpg"  
